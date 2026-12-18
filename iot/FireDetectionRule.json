@@ -1,0 +1,17 @@
+{
+    "ruleName": "FireDetectionRule",
+    "sql": "SELECT * FROM 'fire/sensor/data'\nWHERE temperature >= 60 OR smokeDetected = true",
+    "description": "Detect simulated fire events and start FireAlertWorkflow",
+    "createdAt": "2026-12-18T16:48:13+00:00",
+    "actions": [
+        {
+            "stepFunctions": {
+                "executionNamePrefix": "FireIoT",
+                "stateMachineName": "FireAlertWorkflow",
+                "roleArn": "arn:aws:iam::375042920381:role/LabRole"
+            }
+        }
+    ],
+    "ruleDisabled": false,
+    "awsIotSqlVersion": "2016-03-23"
+}
