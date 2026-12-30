@@ -1,0 +1,26 @@
+[
+    {
+        "LogGroup": "/aws/lambda/FireAcknowledge",
+        "RetentionDays": 30
+    },
+    {
+        "LogGroup": "/aws/lambda/FireCreateIncident",
+        "RetentionDays": 30
+    },
+    {
+        "LogGroup": "/aws/lambda/FireEscalate",
+        "RetentionDays": 30
+    },
+    {
+        "LogGroup": "/aws/lambda/FireMarkAcknowledged",
+        "RetentionDays": 30
+    },
+    {
+        "LogGroup": "/aws/lambda/FireNotifyResponsible",
+        "RetentionDays": 30
+    },
+    {
+        "LogGroup": "/aws/vendedlogs/states/FireAlertWorkflow",
+        "RetentionDays": 30
+    }
+]

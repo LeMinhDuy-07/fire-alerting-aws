@@ -1,0 +1,7 @@
+{
+    "POST /acknowledge": {
+        "DetailedMetricsEnabled": true,
+        "ThrottlingBurstLimit": 10,
+        "ThrottlingRateLimit": 5.0
+    }
+}

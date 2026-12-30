@@ -1,0 +1,19 @@
+{
+    "metricFilters": [
+        {
+            "filterName": "InvalidAckCodeFilter",
+            "filterPattern": "\"INVALID_ACK_CODE\"",
+            "metricTransformations": [
+                {
+                    "metricName": "InvalidAckCount",
+                    "metricNamespace": "FireAlert/Week3",
+                    "metricValue": "1",
+                    "defaultValue": 0.0
+                }
+            ],
+            "creationTime": 1798641098956,
+            "logGroupName": "/aws/lambda/FireAcknowledge",
+            "applyOnTransformedLogs": false
+        }
+    ]
+}

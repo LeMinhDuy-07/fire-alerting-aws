@@ -1,0 +1,10 @@
+[
+    {
+        "Name": "FireAlert-InvalidAckAlarm",
+        "Namespace": "FireAlert/Week3",
+        "Metric": "InvalidAckCount",
+        "Threshold": 3.0,
+        "Period": 300,
+        "Statistic": "Sum"
+    }
+]
